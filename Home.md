@@ -14,4 +14,4 @@ Check it [here](https://codepen.io/Eidan78/pen/qBdEoyw).
 # [Movie Seat Booking](https://github.com/Eidan78/Web-Projects/tree/master/Movie%20Seat%20Booking)
 you can book your seat for your favorite movie, the app will take care to save on local storage the seats you choose and will to the math for you.
 
-Check it [here]https://codepen.io/Eidan78/pen/XWbzogg.
+Check it [here](https://codepen.io/Eidan78/pen/XWbzogg).
